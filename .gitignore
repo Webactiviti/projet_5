@@ -8,6 +8,7 @@ wheels/
 
 # Virtual environments
 .venv
+.env
 
 # Jupyter Notebooks checkpoints
 .ipynb_checkpoints/
